@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Non publié]
+- AnyDesk remplacé par RustDesk (serveur auto-hébergé `assistance.groupecouture.ca`), Windows seulement : l'usager donne l'ID et le mot de passe.
 - Le logo Groupe Couture remplace le titre texte dans l'en-tête ; titre de l'onglet : « Groupe Couture — Assistance à distance ».
 - Domaine personnalisé : https://911.groupecouture.ca/ (fichier `CNAME`).
 - Retrait du code d'accès et du formulaire (ancienne étape 3) : le numéro est donné au technicien par téléphone.

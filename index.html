@@ -49,19 +49,21 @@
     <section class="card">
       <div class="step">Étape 1</div>
       <h2>Téléchargez le logiciel d'aide</h2>
-      <a id="dl" class="btn" href="#">⬇ Télécharger AnyDesk pour Windows</a>
-      <p class="muted">Le fichier « AnyDesk.exe » apparaît dans votre navigateur
-        (en haut ou en bas) ou dans votre dossier Téléchargements.</p>
+      <a id="dl" class="btn" href="#">⬇ Télécharger l'assistance pour Windows</a>
+      <p class="muted">Le fichier « rustdesk-host=… .exe » apparaît dans votre navigateur
+        (en haut ou en bas) ou dans votre dossier Téléchargements. Pour ordinateurs Windows seulement.</p>
     </section>
 
     <section class="card">
       <div class="step">Étape 2</div>
       <h2>Ouvrez le fichier</h2>
-      <p>Cliquez sur « AnyDesk.exe ». Il n'est pas nécessaire de l'installer.
-        Une fenêtre s'ouvre avec un numéro, par exemple :</p>
-      <div class="fakeid">Ce poste : <strong>123 456 789</strong></div>
-      <p><strong>Donnez ce numéro au technicien</strong> (par téléphone). Gardez la fenêtre
-        AnyDesk ouverte et cliquez sur « Accepter » quand elle le demande.</p>
+      <p>Cliquez sur le fichier téléchargé. Il n'est pas nécessaire de l'installer.
+        Si Windows affiche un avertissement, cliquez sur « Informations complémentaires »,
+        puis sur « Exécuter quand même ». Une fenêtre s'ouvre avec un identifiant
+        et un mot de passe, par exemple :</p>
+      <div class="fakeid">ID : <strong>123 456 789</strong><br>Mot de passe : <strong>abc123</strong></div>
+      <p><strong>Donnez ces deux informations au technicien</strong> (par téléphone). Gardez la
+        fenêtre ouverte et cliquez sur « Accepter » si elle le demande.</p>
     </section>
   </div>
 </main>
@@ -69,7 +71,9 @@
 <script src="config.js"></script>
 <script>
   document.title = window.CONFIG.titre;
-  document.getElementById("dl").href = window.CONFIG.anydeskUrl;
+  var dl = document.getElementById("dl");
+  dl.href = window.CONFIG.rustdeskUrl;
+  dl.setAttribute("download", window.CONFIG.rustdeskNom);
 </script>
 </body>
 </html>

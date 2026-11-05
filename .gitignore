@@ -11,3 +11,6 @@ dist/
 *.msi
 
 .DS_Store
+
+# Exception : exe portable RustDesk hébergé ici pour que le lien de téléchargement garde le nom de fichier (serveur + clé)
+!rustdesk.exe
