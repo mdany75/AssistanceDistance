@@ -1,6 +1,7 @@
 # Changelog
 
 ## [Non publié]
+- Client RustDesk mis à jour : 1.5.3 (au lieu de 1.5.1).
 - AnyDesk remplacé par RustDesk (serveur auto-hébergé `assistance.groupecouture.ca`), Windows seulement : l'usager donne l'ID et le mot de passe.
 - Le logo Groupe Couture remplace le titre texte dans l'en-tête ; titre de l'onglet : « Groupe Couture — Assistance à distance ».
 - Domaine personnalisé : https://911.groupecouture.ca/ (fichier `CNAME`).

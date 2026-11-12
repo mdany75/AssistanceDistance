@@ -27,5 +27,5 @@ Remplacer `rustdesk.exe` par le nouvel exe portable Windows x86_64 officiel
 (https://github.com/rustdesk/rustdesk/releases/latest), puis mettre à jour la version et le hash SHA-256
 ci-dessous.
 
-- Version : 1.5.1
-- SHA-256 : 319206042390ebfcba934cf0baa2f612f34de463c78c843b7cb8c22097c4bf7b
+- Version : 1.5.3
+- SHA-256 : 523ba0efbf62a21739961b62c7daaffb44d3da86139c546b364fd4e1333ed249
